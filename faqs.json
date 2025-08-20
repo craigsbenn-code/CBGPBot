@@ -1,0 +1,62 @@
+[
+  {
+    "intent": "prescriptions.request",
+    "question_patterns": "repeat prescription|order meds|pharmacy nomination|prescription processing time",
+    "answer_html": "You can request repeat prescriptions through the <a href=\"https://www.nhs.uk/nhs-app/\" target=\"_blank\" rel=\"noopener\">NHS App</a> or via your nominated pharmacy. We do not accept requests by phone. Requests take <strong>2 working days</strong> to process. <a href=\"/repeat-prescriptions\">Request a repeat</a>.",
+    "actions": "OPEN_URL:/repeat-prescriptions",
+    "audience": "all",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  },
+  {
+    "intent": "appointments.general",
+    "question_patterns": "book appointment|cancel appointment|DNA policy|telephone appointment|home visit",
+    "answer_html": "Book or cancel online using our <a href=\"/appointments\">appointments page</a>. Please cancel if you no longer need your slot. For housebound patients, you may request a home visit. For urgent but not life-threatening needs, use <a href=\"https://111.nhs.uk\" target=\"_blank\" rel=\"noopener\">NHS 111</a>.",
+    "actions": "OPEN_URL:/appointments",
+    "audience": "all",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  },
+  {
+    "intent": "results.viewing",
+    "question_patterns": "test results|blood test|how long results|view results",
+    "answer_html": "Results usually take <strong>3–5 working days</strong>. We will contact you if we need to discuss them. You can view available results in the <a href=\"https://www.nhs.uk/nhs-app/\" target=\"_blank\" rel=\"noopener\">NHS App</a>. <a href=\"/test-results\">About test results</a>.",
+    "actions": "OPEN_URL:/test-results",
+    "audience": "all",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  },
+  {
+    "intent": "registration.new_patient",
+    "question_patterns": "register|new patient|catchment area|GMS1|ID address proof|temporary resident",
+    "answer_html": "Check the catchment area, then complete our online registration form. Providing ID/address helps but is not required to register. <a href=\"/register\">Register now</a>.",
+    "actions": "OPEN_URL:/register",
+    "audience": "new-patient",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  },
+  {
+    "intent": "admin.fit_note",
+    "question_patterns": "fit note|sick note|medical certificate|off work more than 7 days",
+    "answer_html": "If you've been off work <strong>7 days or less</strong>, use self-certification (SC2). For more than 7 days, request a Fit Note via our admin form. <a href=\"https://www.nhs.uk/conditions/fit-note/\" target=\"_blank\" rel=\"noopener\">About Fit Notes</a> • <a href=\"/admin-request\">Request a Fit Note</a>.",
+    "actions": "OPEN_URL:/admin-request",
+    "audience": "all",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  },
+  {
+    "intent": "complaints.feedback",
+    "question_patterns": "complaint|feedback|concern|praise",
+    "answer_html": "We value your feedback. Please use our feedback and complaints process so we can investigate and respond. <a href=\"/feedback-and-complaints\">Give feedback or make a complaint</a>.",
+    "actions": "OPEN_URL:/feedback-and-complaints",
+    "audience": "all",
+    "availability": "always",
+    "updated_by": "Practice Admin",
+    "updated_at": "2025-08-20"
+  }
+]
